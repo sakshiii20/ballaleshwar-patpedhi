@@ -1,0 +1,1238 @@
+{
+  "navbar": {
+    "home": "Home",
+    "aboutUs": "About Us",
+    "boardOfDirectors": "Board Of Directors",
+    "branchOfficerBoard": "Branch Officer Board",
+    "imageGallery": "Image Gallery",
+    "financialStatus": "Financial Status",
+    "applyNow": "Apply Now",
+    "loanCalculator": "Loan Calculator",
+
+    "service": "Service",
+    "mobileApp": "Mobile App",
+    "neft": "NEFT / RTGS / IMPS",
+
+    "deposit": "Deposit",
+    "savingsDeposits": "Savings Deposits",
+    "termDeposits": "Term Deposits",
+    "excellenceSavings": "Excellence Savings Deposits",
+    "doubleDeposits": "Double Deposits",
+    "monthlyFD": "Monthly Fixed Deposits",
+    "periodicMelting": "Periodic Melting",
+    "lakshadhishKeep": "Lakshadhish Keep",
+    "childDevelopment": "Keep Child Development",
+
+    "loan": "Loan",
+    "personalLoan": "Personal Loan",
+    "homeShopLoan": "Home Shop Loan",
+    "sonetaranLoan": "Sonetaran Loan",
+    "depositLoan": "Deposit Loan",
+    "realEstateMortgage": "Real Estate Mortgage",
+    "vehicleMortgage": "Vehicle Mortgage",
+
+    "branch": "Branch",
+    "naviMumbai": "Navi Mumbai Branches",
+    "mumbai": "Mumbai Branches",
+    "thane": "Thane Branches",
+    "pune": "Pune Branches",
+
+    "contact": "Contact",
+    "apply": "Apply",
+
+    "welcomeText": "!!! WELCOME TO BALLALESHWAR SAHAKARI PATPEDI LTD !!!",
+
+    "english": "English",
+    "marathi": "Marathi"
+  },
+  
+  "contactPage": {
+    "header": {
+      "title": "Contact Us",
+      "subtitle": "We’re here to help. Reach out to us anytime."
+    },
+    "form": {
+      "heading": "If you have any questions, please ask.",
+      "name": "Your Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "topic": "Your Topic",
+      "messageLabel": "If you have any questions, ask them here.",
+      "submit": "Submit Form"
+    },
+    "info": {
+      "workingHours": "Working Hours",
+      "workingTime": "Monday to Saturday: 10:00 to 6:00 | Sunday: Closed",
+      "office": "Administrative Office",
+      "address": "Nataraj Co-op. Housing Society Ltd., Shop No. 5A, Plot No. 15, Sector 4, Sanpada, Navi Mumbai 400705",
+      "contact": "Contact Us",
+      "phone": "022-27750568 | 022-27750569",
+      "email": "E-mail",
+      "emailAddress": "ballaleshwar18@yahoo.in"
+    },
+    "popup": {
+      "title": "Submitted Successfully!",
+      "message": "We will get back to you shortly.",
+      "button": "Great!"
+    }
+  },
+  
+  "aboutPage": {
+    "hero": {
+      "title": "Our Legacy of Trust"
+    },
+    "history": {
+      "established": "Established 1998",
+      "title": "The History of Ballaleshwar",
+      "paragraph1": "Originating from Ballalwadi, our organization was named after the village deity, Ballaleshwar. Founded in 1998, we began with a small group of activists and Mumbai Port Trust employees committed to local growth.",
+      "paragraph2": "From a humble beginning with 529 members and 1 Crore business, we have evolved into a technology-driven leader with 12 branches across Maharashtra, fully computerized and adopting modern CBS systems."
+    },
+    "stats": {
+      "members": "Active Members",
+      "turnover": "Business Turnover (₹)",
+      "branches": "Branches",
+      "years": "Years of Excellence"
+    },
+    "missionVision": {
+      "sectionTitle": "Our Mission & Vision",
+      "missionTitle": "Our Mission",
+      "missionText": "To provide our customers with a full range of high-quality financial services, fostering economic growth and stability for every member of our society.",
+      "visionTitle": "Vision 2025",
+      "visionText": "We are on a successful journey towards reaching a business milestone of ₹175 Crores by the year 2024-2025, while maintaining our leadership in modern banking technology."
+    },
+    "board": {
+      "title": "Board of Directors",
+      "subtitle": "The visionaries leading us towards a digital future.",
+      "chairman": "Chairman",
+      "viceChairman": "Vice Chairman",
+      "director": "Director"
+    }
+  },
+  
+  "apply": {
+    "title": "Apply For Loan",
+    "subtitle": "Secure. Transparent. Trusted financial solutions.",
+    "formTitle": "Loan Application Form",
+    "loanAmount": "Desired Loan Amount",
+    "annualIncome": "Annual Income",
+    "loanType": "Loan Type",
+    "chooseLoan": "Choose Loan Type",
+    "personalLoan": "Personal Loan",
+    "vehicleLoan": "Vehicle Mortgage Loan",
+    "homeLoan": "Home Loan",
+    "realEstateLoan": "Real Estate Mortgage Loan",
+    "goldLoan": "Gold and Silver Loan",
+    "loanPurpose": "Loan Purpose",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "dob": "Date of Birth",
+    "phone": "Your Phone Number",
+    "email": "Email Address",
+    "address": "Residential Address",
+    "city": "City",
+    "companyName": "Company Name",
+    "companyAddress": "Company Address",
+    "submit": "Submit Application",
+    "successTitle": "Application Submitted",
+    "successMessage": "Your loan application has been successfully submitted.",
+    "close": "Close"
+  },
+"mobile": {
+  "title": "Mobile Banking App",
+  "subtitle": "Experience secure, fast and smart banking from the comfort of your home.",
+  "description": "Mobile app means mobile banking. Mobile banking is a new way of doing business and this will eliminate the need to carry cash or visit the bank for work.\n\nIf you want to know your account balance, withdraw cash or transfer money, you can use this Ballaleshwar mobile app (mobile banking) and you will not need to visit the bank.\n\nWith this app, you can pay money, withdraw money, check account balance, pay bills, etc., even from the comfort of your home.",
+  "servicesTitle": "Service Facilities",
+  "mobileApp": "Mobile App",
+  "transfer": "NEFT / RTGS / IMPS",
+  "officeHours": "Office Hours",
+  "weekdays": "Monday - Saturday",
+  "weekdayTime": "10:00 AM - 6:00 PM",
+  "sunday": "Sunday",
+  "closed": "Closed"
+},
+"neft": {
+  "title": "NEFT / RTGS / IMPS",
+  "subtitle": "Easy and secure online fund transfer services",
+  "description": "There are three methods in use to transfer money online from one account to another bank account.\n\nThis is a very simple fund transfer method. Under this, money is sent in less time.\n\nWith the help of NEFT / RTGS / IMPS, you can transfer as much money as you want from one bank account i.e. your account in Ballaleshwar to any other bank account at the same time. You can use this facility anytime and anywhere.\n\nTo do NEFT / RTGS / IMPS online, you must have Ballaleshwar's mobile app. You can use this facility from anywhere i.e. from home or from work.",
+  "servicesTitle": "Service Facilities",
+  "mobileApp": "Mobile App",
+  "transfer": "NEFT / RTGS / IMPS",
+  "officeHours": "Office Hours",
+  "weekdays": "Monday To Saturday",
+  "weekdayTime": "10:00 AM - 6:00 PM",
+  "sunday": "Sunday",
+  "closed": "Closed"
+},
+"personalLoan": {
+  "title": "Personal Loan",
+  "loanTypes": "Loan Types",
+  "loanList": [
+    "Personal Loan",
+    "Vehicle Mortgage",
+    "Home / Shop Loan",
+    "Real Estate Mortgage",
+    "Sonetaran Loan",
+    "Deposit Loan"
+  ],
+  "officeHours": "Office Hours",
+  "weekdays": "Mon - Sat",
+  "weekdayTime": "10:00 to 6:00",
+  "sunday": "Sunday",
+  "closed": "Closed",
+  "description": "A personal loan is a loan taken for yourself. That is, a loan taken for your personal work such as children's education, marriage, medical, home renovation or purchase of something, etc. There is no need to keep any collateral for this loan. This loan is approved immediately with minimal documentation.",
+  "interest": "Interest Rate",
+  "featuresTitle": "Features / Benefits",
+  "features": [
+    "Immediate loan at the branch level",
+    "No collateral required",
+    "No prepayment fee",
+    "Loan limit is maximum Rs. 125,000/-",
+    "Loan Security Insurance Policy included",
+    "You can pay the loan amount any number of times a month"
+  ],
+  "eligibilityTitle": "Eligibility",
+  "eligibility": [
+    "The person applying must be a member of the organization.",
+    "There should be two capable landlord members who can repay the loan individually.",
+    "The landlords should not be from the same family.",
+    "A member can have a maximum of two loans for land.",
+    "There must be active transactions in the savings account."
+  ],
+  "documentsTitle": "Required Documents",
+  "documents": [
+    "Salary slips / income certificate / IT returns of the last three years.",
+    "Updated photographs of the applicant and the guarantor.",
+    "Aadhar card, PAN card, and ration card (Xerox copies).",
+    "Bank statement of the applicant and guarantor for the last 6 months.",
+    "Proof of loan utilization along with the reason for the loan."
+  ],
+  "apply": "Apply Now"
+}
+,
+  "homeLoan": {
+    "header": "Home / Shop Loan (New Construction)",
+
+    "loanTypes": "Loan Types",
+
+    "loanTypeList": {
+      "personal": "Personal Loan",
+      "vehicle": "Vehicle Mortgage",
+      "home": "Home / Shop Loan",
+      "realEstate": "Real Estate Mortgage",
+      "sonetaran": "Sonetaran Loan",
+      "deposit": "Deposit Loan"
+    },
+
+    "officeHours": "Office Hours",
+    "monSat": "Mon - Sat",
+    "time": "10:00 to 6:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+
+    "description": "Home loan can be taken for construction of a new house or for purchase of a new house / shop / plot.",
+
+    "loanInfo": {
+      "typeLabel": "Loan Type:",
+      "typeValue": "New house / shop / plot purchase (New Construction)",
+      "limitLabel": "Loan Limit:",
+      "limitValue": "75% of valuation up to maximum Rs. 40 lakhs",
+      "periodLabel": "Loan Period:",
+      "periodValue": "180 Equal Monthly Installments",
+      "interestLabel": "Interest Rate:",
+      "interestValue": "13%"
+    },
+
+    "featuresTitle": "Features / Benefits",
+    "features": [
+      "75% of the valuation or maximum Rs. 40 lakhs whichever is less.",
+      "No fee if the loan is repaid before due date.",
+      "Loan Security Insurance Policy.",
+      "EMI facility available.",
+      "Installments can be paid through daily deposits, cheque or ECS."
+    ],
+
+    "eligibilityTitle": "Eligibility",
+    "eligibility": [
+      "Applicant must be a member of the organization.",
+      "Must have sufficient income to repay the loan.",
+      "Two capable landlord members required as guarantors.",
+      "Landlords must not belong to the same family.",
+      "Member can have maximum two loans.",
+      "Member must bear registration cost, stamp duty and other charges.",
+      "Savings account must have regular transactions."
+    ],
+
+    "documentsTitle": "Required Documents",
+    "documents": [
+      "Salary slip / Income certificate / IT returns of last 3 years (Certified by CA).",
+      "Updated photographs of applicant and guarantor.",
+      "Aadhar card, PAN card, electricity bill, ration card (Xerox copies).",
+      "Bank statements of applicant and guarantor for last 6 months.",
+      "Complete chain documents from original owner to final sale.",
+      "Construction completion certificate & occupancy certificate.",
+      "Architect plan & possession receipt.",
+      "Certified copy of society / housing registration certificate.",
+      "Original share certificate & NOC from society / builder.",
+      "Original payment receipts of house purchase.",
+      "Electricity bill, maintenance receipts & tax payment receipts.",
+      "Title report, search report & property valuation by authorized valuer."
+    ],
+
+    "applyNow": "Apply Now"
+  },
+"sonetaranLoan": {
+  "headerTitle": "Gold Loan (Sonetaran Loan)",
+
+  "loanTypes": "Loan Types",
+
+  "loanTypeList": {
+    "personal": "Personal Loan",
+    "vehicle": "Vehicle Mortgage",
+    "homeShop": "Home / Shop Loan",
+    "realEstate": "Real Estate Mortgage",
+    "sonetaran": "Sonetaran Loan",
+    "deposit": "Deposit Loan"
+  },
+
+  "officeHours": "Office Hours",
+  "monSat": "Mon - Sat",
+  "timing": "10:00 to 6:00",
+  "sunday": "Sunday",
+  "closed": "Closed",
+
+  "intro": "In our daily life, sometimes we suddenly face financial difficulties. In such situations, pledge your gold with the institution and get a loan within half an hour with minimal documentation and low interest rate.",
+
+  "goldLoan": "Gold Loan",
+  "goldODLoan": "Gold OD (Overdraft) Loan",
+  "interestRate": "Interest Rate",
+
+  "features": "Features / Benefits",
+  "eligibility": "Eligibility",
+  "documents": "Required Documents",
+
+  "goldLoanFeatures": [
+    "Immediate loan facility at branch level.",
+    "No prepayment charges.",
+    "Loan limit 75% to 85% of gold valuation or maximum Rs. 25,00,000 whichever is less.",
+    "Loan period 12 months.",
+    "Repayment allowed multiple times in a month."
+  ],
+
+  "goldODFeatures": [
+    "Immediate loan facility at branch level.",
+    "No prepayment charges.",
+    "Loan limit 90% of gold valuation or maximum Rs. 25,00,000 whichever is less.",
+    "Loan period 12 months.",
+    "Repayment allowed multiple times in a month."
+  ],
+
+  "eligibilityList": [
+    "Applicant must be a member of the organization.",
+    "Must have sufficient income.",
+    "Gold ornaments pledged must be applicant’s own property."
+  ],
+
+  "documentsList": [
+    "Updated photograph of applicant.",
+    "Aadhar card & PAN card (Xerox).",
+    "Gold purchase receipts.",
+    "Guarantee letter stating gold belongs to self/family.",
+    "Consent letter (if female member involved).",
+    "Gold valuation certificate from authorized valuer."
+  ],
+
+  "applyNow": "Apply Now"
+},
+"depositLoan": {
+  "headerTitle": "Deposit Loan",
+
+  "loanTypes": "Loan Types",
+  "loanTypeList": {
+    "personal": "Personal Loan",
+    "vehicle": "Vehicle Mortgage",
+    "homeShop": "Home / Shop Loan",
+    "realEstate": "Real Estate Mortgage",
+    "sonetaran": "Sonetaran Loan",
+    "deposit": "Deposit Loan"
+  },
+
+  "officeHours": "Office Hours",
+  "monSat": "Mon - Sat",
+  "timing": "10:00 to 6:00",
+  "sunday": "Sunday",
+  "closed": "Closed",
+
+  "description": "You can get a loan by pledging your deposit in the institution at a very low interest rate. This keeps your deposit safe while helping you overcome temporary financial difficulties.",
+
+  "features": "Features / Benefits",
+  "eligibility": "Eligibility",
+  "documents": "Required Documents",
+
+  "featureList": [
+    "Immediate loan facility at branch level.",
+    "No prepayment charges.",
+    "Loan limit up to 90% of the face value of the deposit.",
+    "Interest rate will be 2% higher than the deposit interest rate.",
+    "Loan repayment period is up to deposit maturity date or maximum 12 months (whichever is earlier).",
+    "Additional loan facilities can be availed against the same deposit."
+  ],
+
+  "eligibilityList": [
+    "Applicant must be a member of the organization.",
+    "Loan can be taken only against deposit in applicant’s own name."
+  ],
+
+  "documentList": [
+    "Original deposit certificate held in applicant’s own name."
+  ],
+
+  "applyNow": "Apply Now"
+},
+
+  "realEstate": {
+    "title": "Real Estate Mortgage Loan",
+    "loanTypes": "Loan Types",
+    "officeHours": "Office Hours",
+    "monSat": "Mon - Sat",
+    "timing": "10:00 to 6:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "applyNow": "Apply Now",
+
+    "loanList": {
+      "personal": "Personal Loan",
+      "vehicle": "Vehicle Mortgage",
+      "homeShop": "Home / Shop Loan",
+      "realEstate": "Real Estate Mortgage",
+      "sonetaran": "Sonetaran Loan",
+      "deposit": "Deposit Loan"
+    },
+
+    "labels": {
+      "loanType": "Loan Type:",
+      "loanLimit": "Loan Limit:",
+      "loanPeriod": "Loan Period:",
+      "interestRate": "Interest Rate:"
+    },
+
+    "houseShop": {
+      "title": "A) House / Shop Mortgage Loan",
+      "type": "House / Shop Mortgage Loan (Housing society must be registered)",
+      "limit": "50% of valuation up to maximum Rs. 40 lakhs",
+      "period": "120 Equal Monthly Installments",
+      "interest": "13%",
+      "featuresTitle": "Features / Benefits",
+      "eligibilityTitle": "Eligibility",
+      "documentsTitle": "Required Documents"
+    },
+
+    "land": {
+      "title": "B) Land Mortgage Loan",
+      "type": "Real Estate Land Mortgage within Gram Panchayat / Municipality Limits",
+      "limit": "50% of valuation up to maximum Rs. 40 lakhs",
+      "period": "120 Equal Monthly Installments",
+      "interest": "13%",
+      "documentsLand": "Required Documents (Land Mortgage)",
+      "documentsHouse": "Required Documents (House Mortgage)"
+    }
+  },
+  "vehicleMortgage": {
+    "title": "Vehicle Mortgage Loan",
+    "loanTypes": "Loan Types",
+    "officeHours": "Office Hours",
+    "monSat": "Mon - Sat",
+    "timing": "10:00 to 6:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "applyNow": "Apply Now",
+
+    "loanList": {
+      "personal": "Personal Loan",
+      "vehicle": "Vehicle Mortgage",
+      "homeShop": "Home / Shop Loan",
+      "realEstate": "Real Estate Mortgage",
+      "sonetaran": "Sonetaran Loan",
+      "deposit": "Deposit Loan"
+    },
+
+    "description": "Buying a used vehicle: This vehicle loan will be provided for the purchase of a used vehicle less than 5 years old.",
+
+    "interestRateLabel": "Interest Rate:",
+
+    "sections": {
+      "features": {
+        "title": "Features / Benefits",
+        "items": [
+          "50% of the vehicle valuation or maximum Rs. 40 lakhs, whichever is less.",
+          "No prepayment charges.",
+          "Loan Security Insurance Policy included.",
+          "Loan amount can be paid multiple times in a month.",
+          "EMI facility available.",
+          "Installments can be paid through cheque or ECS."
+        ]
+      },
+      "eligibility": {
+        "title": "Eligibility",
+        "items": [
+          "Applicant must be a member of the organization.",
+          "Must have sufficient income to repay the loan.",
+          "Two competent landlord members required as guarantors.",
+          "Landlords should not belong to the same family.",
+          "A member can avail maximum two loans.",
+          "Savings account must have active transactions."
+        ]
+      },
+      "documents": {
+        "title": "Required Documents",
+        "items": [
+          "Salary slips / income certificate / IT returns of applicant and guarantor for last 3 years.",
+          "Updated passport size photographs.",
+          "Aadhar card, PAN card, electricity bill, ration card (Xerox copies).",
+          "Bank statements of applicant and guarantor for last 6 months.",
+          "Vehicle appraisal by organization’s official appraiser.",
+          "RTO encumbrance entry on RC book of pledged vehicle.",
+          "All RTO related forms (TT set) must be filled."
+        ]
+      },
+      "newVehicle": {
+        "title": "New Vehicle Salvage Loan",
+        "items": [
+          "12% for 60 months (Private Vehicles).",
+          "13% for 48 months (Commercial Vehicles).",
+          "80% of vehicle quotation or maximum Rs. 40 lakhs, whichever is lower.",
+          "No prepayment charges.",
+          "Loan Security Insurance Policy included."
+        ]
+      }
+    }
+},
+
+  "branches": {
+    "title": "Navi Mumbai Branches",
+    "subtitle": "Ballaleshwar Patpedhi Ltd.",
+    "branchOfficer": "Branch Officer",
+
+    "list": [
+      {
+        "name": "Sanpada Branch",
+        "officer": "Varsha Jayaprakash Tamhane",
+        "phone": "9372724052",
+        "email": "ballsanpada@gmail.com",
+        "address": "Shop No. S-1, Ground Floor, Yashashree Plaza Sosa, Sector-8, Sanpada (East), Navi Mumbai"
+      },
+      {
+        "name": "Kamothe Branch",
+        "officer": "Mr. Mayur Anil Jagtap",
+        "phone": "9372724058",
+        "email": "ballkamothe@rediffmail.com",
+        "address": "Sur Malhar Co-op Society, Shop No.18, Sector-36, Plot 43, Kamothe, Navi Mumbai"
+      },
+      {
+        "name": "Ghansoli Branch",
+        "officer": "Mr. Nilesh Dattu Duraffe",
+        "phone": "9372724063",
+        "email": "ballghansoli@gmail.com",
+        "address": "Neelkanth Co-op Housing Society Ltd, Shop No.17, Plot 09, Opp Ghansoli Station"
+      },
+      {
+        "name": "Nerul Branch",
+        "officer": "Mrs. Kavita Nilesh Parkhe",
+        "phone": "9372724056",
+        "email": "ballaleshwarnerul@gmail.com",
+        "address": "Amrita Sadan Co-op Ho Soc, Shop No.4, Plot 13-14, Sector 22, Nerul (W)"
+      }
+    ]
+  },
+  
+  "mumbaiBranches": {
+    "title": "Mumbai Branches",
+    "organization": "Ballaleshwar Patpedhi Ltd.",
+    "branchOfficer": "Branch Officer",
+
+    "branches": [
+      {
+        "name": "Dongari Branch",
+        "officer": "Mrs. Archana Dattatraya Thorat",
+        "phone": "9372724051",
+        "email": "dongribr.ballaleshwar@yahoo.in",
+        "address": "11/11 A, Amir Building, Narowji Hill Road No., Dongri (Noorbag)"
+      },
+      {
+        "name": "Kanjurmarg Branch",
+        "officer": "Mrs. Swati Satish Auti",
+        "phone": "9372724053",
+        "email": "ballkanjur98@diffmail.com",
+        "address": "Shop No. 8, God Colony, Annabhau Godbole Marg, Kanjurmarg (East), Mumbai"
+      },
+      {
+        "name": "Ghatkopar Branch",
+        "officer": "Mrs. Sunita Subhash Tamboli",
+        "phone": "9372724054",
+        "email": "ballghatkopar@gmail.com",
+        "address": "Patil Chawl, Room No. 3, Jawaharbhai Plot Near Hanuman Temple, R. B. Kadam Marg, Bhatwadi, Ghatkopar (W), Mumbai"
+      },
+      {
+        "name": "Bhandup Branch",
+        "officer": "Mr. Kundlik Baban Gholap",
+        "phone": "9372724060",
+        "email": "ballbhandup@gmail.com",
+        "address": "Shop No. 9, Hemapark Co-Op Society, B-Wing, Building No. 2, Veer Savarkar Marg, Bhandup (East), Mumbai"
+      }
+    ]
+  },
+  "thaneBranches": {
+  "title": "Thane Branches",
+  "organization": "Ballaleshwar Patpedhi Ltd.",
+  "branchOfficer": "Branch Officer",
+
+  "branches": [
+    {
+      "name": "Kalyan Branch",
+      "officer": "Mrs. Sangita Vijay Aher",
+      "phone": "9372724061",
+      "email": "kalyanballaleshwar@gmail.com",
+      "address": "Shiv Bhagyashree Apartment, Shop No. 3, Tisgaon Road, Mhasoba Chowk, Kalyan (East)."
+    },
+    {
+      "name": "Badlapur Branch",
+      "officer": "Mr. Aved Ashok Jadhav",
+      "phone": "9372724064",
+      "email": "bspbadlapur@gmail.com",
+      "address": "Office No. 13, Sai Prasad Building, 1st Floor, B-Wing, Above Sahakar Hotel, Badlapur (W)"
+    }
+  ]
+},
+"puneBranches": {
+  "title": "Pune Branches",
+  "organization": "Ballaleshwar Patpedhi Ltd.",
+  "branchOfficer": "Branch Officer",
+
+  "branches": [
+    {
+      "name": "Junnar Branch",
+      "officer": "Mrs. Sadhana Narendra Tamboli",
+      "phone": "9072724055",
+      "email": "balljunnar@gmail.com",
+      "address": "Shop No. 1, Ground Floor, 25 O, Atharva Heights, Sarai Peth, T. Junnar District Pune."
+    },
+    {
+      "name": "Manchar Branch",
+      "officer": "Mrs. Rupali Sandeep Kulwade",
+      "phone": "9372724057",
+      "email": "ballmanchar30@gmail.com",
+      "address": "Trimurti Complex, B Wing, 1st Floor, Gala No.3. Manchar, Tal. Ambegaon, Dist. Pune."
+    },
+    {
+      "name": "Bankarfata Branch",
+      "officer": "Mr. Vasant Bajirao Gawade",
+      "phone": "9372724059",
+      "email": "ballbankarfata15@gmail.com",
+      "address": "Santkrupa Building, 1st Floor, Room No. 02, Bankarphata, Tal. Junnar, Dist. Pune."
+    },
+    {
+      "name": "Otur Branch",
+      "officer": "Mr. Sandesh Ramesh Dongre",
+      "phone": "9372724062",
+      "email": "ballotur@gmail.com",
+      "address": "Quality Heights, Shop No. 2, 1st Floor, Near Otur Stand, Otur, Tal. Junnar, Dist. Pune."
+    }
+  ]
+},
+
+  "membership": {
+    "title": "Fill out the membership application form",
+    "section1": "Office Use & Identity",
+    "section2": "Applicant Details",
+    "section3": "Financial Information",
+    "section4": "Contact & ID Proofs",
+    "section5": "Heir Details",
+
+    "memberNo": "Member No.",
+    "mwfNo": "MWF No.",
+    "savingsAccount": "Savings Account No",
+    "clientId": "Client ID",
+    "branch": "Branch",
+    "branchMain": "Main Branch",
+    "branchA": "Branch A",
+    "branchB": "Branch B",
+    "photo": "Applicant Photo",
+
+    "firstName": "Applicant First Name",
+    "middleName": "Applicant Middle Name",
+    "surname": "Applicant Surname",
+    "age": "Applicant Age",
+    "dob": "Date of Birth",
+
+    "otherInstitution": "Member of other financial institution",
+    "yes": "Yes",
+    "no": "No",
+
+    "currentAddress": "Current Residential Address",
+    "permanentAddress": "Permanent Village Address",
+    "workAddress": "Business / Work Address",
+
+    "shareAmount": "Member Share Amount",
+    "welfareFund": "Member Welfare Fund",
+    "savingsDeposit": "Savings Deposit Amount",
+    "admissionFee": "Membership Admission Fee",
+    "otherDeposit": "Other Deposits",
+    "totalSubscription": "Total Membership Subscription",
+
+    "monthlyIncome": "Monthly Income",
+    "annualIncome": "Annual Income",
+
+    "pan": "PAN Number",
+    "aadhaar": "Aadhaar Card No",
+    "email": "E-mail",
+    "telephone": "Telephone Number",
+    "mobile": "Mobile Number",
+
+    "heirFirst": "Heir First Name",
+    "heirMiddle": "Heir Middle Name",
+    "heirSurname": "Heir Surname",
+    "heirAge": "Heir Age",
+    "heirDob": "Heir Date of Birth",
+
+    "relationship": "Relationship with Applicant",
+    "father": "Father",
+    "mother": "Mother",
+    "spouse": "Spouse",
+    "son": "Son",
+    "daughter": "Daughter",
+
+    "heirAddress": "Heir Address",
+
+    "apply": "Apply Now"
+  },
+  
+  "savingsDeposit": {
+    "title": "Savings Deposit",
+
+    "depositTypesTitle": "Deposit Types",
+
+    "depositTypes": [
+      "Savings Deposit",
+      "Excellence Savings Deposit",
+      "Term Deposit",
+      "Double Deposit",
+      "Monthly Fixed Deposit",
+      "Periodic Melting Deposit"
+    ],
+
+    "officeHours": "Office Hours",
+    "weekdays": "Monday to Saturday",
+    "time": "10:00 to 6:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+
+    "description1": "The most popular service of all banks and credit unions is the savings deposit service. The main purpose of this deposit is to help members accumulate maximum savings in a safe and secure manner.",
+
+    "description2": "Anyone can open this account to save money. This account provides the facility of depositing or withdrawing money at any time.",
+
+    "description3": "You can open an account with a minimum balance of Rs. 100/-. Interest is calculated semi-annually and savings deposits offer a guaranteed return of 4%.",
+
+    "interestRate": "Interest Rate:",
+
+    "table": {
+      "srNo": "Sr. No",
+      "type": "Type of Deposit",
+      "deadline": "Deadline (Time Limit)",
+      "interest": "Interest Rate (%)"
+    }
+  },
+  "termDeposit": {
+  "title": "Term Deposit (Fixed Deposit)",
+
+  "depositTypesTitle": "Deposit Types",
+
+  "depositTypes": [
+    "Savings Deposit",
+    "Excellence Savings Deposit",
+    "Term Deposit",
+    "Double Deposit",
+    "Monthly Fixed Deposit",
+    "Periodic Melting Deposit"
+  ],
+
+  "description1": "Term Deposit is a secure investment option where your money remains safe and earns attractive returns. The deposited amount can be withdrawn after the specified maturity period.",
+
+  "description2": "You can avail up to 90% loan facility on this deposit. The loan interest rate will be 2% higher than the deposit rate.",
+
+  "showRegular": "Show Regular Interest Rates",
+  "showSenior": "Show Senior Citizen / Widow Rates",
+
+  "invest": "Invest Now",
+
+  "table": {
+    "sr": "Sr. No",
+    "duration": "Duration",
+    "interest": "Interest Rate",
+    "seniorRate": "Senior Citizen / Widow Rate"
+  },
+
+  "depositData": [
+    { "duration": "30 to 90 Days", "regular": "5.5%", "senior": "-" },
+    { "duration": "91 to 180 Days", "regular": "6.0%", "senior": "-" },
+    { "duration": "181 to 365 Days", "regular": "6.50%", "senior": "-" },
+    { "duration": "13 to 24 Months", "regular": "7.50%", "senior": "-" },
+    { "duration": "25 to 36 Months", "regular": "7.75%", "senior": "8.25%" },
+    { "duration": "37 to 48 Months", "regular": "8.00%", "senior": "8.50%" },
+    { "duration": "49 to 60 Months", "regular": "7.75%", "senior": "8.25%" }
+  ]
+},
+
+  "excellenceSavingsDeposit": {
+    "title": "Excellence (Utkarsh) Savings Deposit",
+    "desc1": "Utkarsh Savings Account is similar to a savings account. This account can be opened with a minimum balance of Rs. 1000/-.",
+    "desc2": "Interest is calculated semi-annually. A special feature of this account is that interest is earned on the deposited amount on a daily basis.",
+    "desc3": "This deposit offers a guaranteed interest rate of 5%.",
+    "interestRate": "Interest Rate:",
+    "tableDeposit": "Utkarsh Savings Deposit"
+  },
+
+  "sidebar": {
+    "depositTypes": "Deposit Types",
+    "officeHours": "Office Hours",
+    "mondayToSaturday": "Monday to Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+
+    "deposits": [
+      "Savings Deposit",
+      "Excellence Savings Deposit",
+      "Term Deposit",
+      "Double Deposit",
+      "Monthly Fixed Deposit",
+      "Periodic Melting Deposit"
+    ]
+  },
+
+  "table": {
+    "srNo": "Sr. No",
+    "depositType": "Type of Deposit",
+    "deadline": "Deadline (Time Limit)",
+    "interestRate": "Interest Rate (%)"
+  },
+  
+  "doubleDeposit": {
+    "title": "Double Deposit (Damduppat Yojana)",
+    "desc1": "Under our Damduppat Yojana, the amount you invest doubles in",
+    "desc1b": "This scheme is designed to help members achieve long-term financial goals with guaranteed returns.",
+    "desc2": "Invest today and let your savings grow safely. After completion of the deposit period, your invested amount becomes double.",
+    "desc3": "This scheme is ideal for future planning such as education, marriage, or retirement savings.",
+    "investmentPeriod": "Investment Period:",
+    "return": "Return:",
+    "months": "Months",
+    "amountDoubles": "Amount Doubles",
+    "depositName": "Double Deposit",
+    "exampleCalculation": "Example Calculation",
+    "investedAmount": "Invested Amount",
+    "amountAfter": "Amount After 105 Months"
+  },
+
+  "sidebar": {
+    "depositTypes": "Deposit Types",
+    "officeHours": "Office Hours",
+    "mondayToSaturday": "Monday to Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "deposits": [
+      "Savings Deposit",
+      "Excellence Savings Deposit",
+      "Term Deposit",
+      "Double Deposit",
+      "Monthly Fixed Deposit",
+      "Periodic Melting Deposit"
+    ]
+  },
+
+  "table": {
+    "srNo": "Sr. No",
+    "depositType": "Type of Deposit",
+    "duration": "Duration",
+    "return": "Return"
+  },
+  
+  "monthlyDeposit": {
+    "title": "Monthly Fixed Deposit Scheme",
+    "desc1": "Everyone needs a certain amount of money for their family expenses. Under this Monthly Fixed Deposit scheme, if the amount you invest is deposited for a fixed period, you will receive monthly interest.",
+    "desc2": "This scheme provides regular monthly income and is ideal for senior citizens and widows who require stable returns.",
+    "interestPaid": "Interest Paid:",
+    "monthly": "Monthly",
+    "duration": "Duration:",
+    "months": "Months",
+    "aNo": "A.No.",
+    "typeOfDeposit": "Type of Deposits",
+    "interestRate": "Interest Rate",
+    "seniorRate": "For Senior Citizens / Widows",
+    "depositName": "Monthly Fixed Deposit",
+    "moreDuration": "More than 49 to 60 Months"
+  },
+
+  "sidebar": {
+    "depositTypes": "Deposit Types",
+    "officeHours": "Office Hours",
+    "mondayToSaturday": "Monday to Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "deposits": [
+      "Savings Deposit",
+      "Excellence Savings Deposit",
+      "Term Deposit",
+      "Double Deposit",
+      "Monthly Fixed Deposit",
+      "Periodic Melting Deposit"
+    ]
+  },
+  
+  "periodicMelting": {
+    "title": "Periodic Melting Deposit Scheme",
+    "desc1": "The organization has introduced a Periodic Melting Deposit Scheme to provide members with systematic withdrawal benefits along with safe investment returns.",
+    "desc2": "Under this scheme, a lump sum amount is deposited for a fixed period, and a portion of the principal along with interest is paid periodically until maturity.",
+    "paymentMode": "Payment Mode:",
+    "paymentType": "Periodic (Monthly/Quarterly)",
+    "duration": "Duration:",
+    "durationValue": "1 to 3 Years",
+    "aNo": "A.No.",
+    "typeDeposit": "Type of Deposits",
+    "interestRate": "Interest Rate",
+    "depositName": "Periodic Melting Deposit",
+    "year": "Year",
+    "years": "Years"
+  },
+  
+  "lakshadhish": {
+    "title": "Ballaleshwar Lakshadhish Dep Yojana",
+    "depositTypes": "Deposit Types",
+    "savingsDeposit": "Savings Deposit",
+    "excellenceSavingsDeposit": "Excellence Savings Deposit",
+    "termDeposit": "Term Deposit",
+    "doubleDeposit": "Double Deposit",
+    "monthlyFixedDeposit": "Monthly Fixed Deposit",
+    "periodicMeltingDeposit": "Periodic Melting Deposit",
+    "officeHours": "Office Hours",
+    "mondaySaturday": "Monday to Saturday",
+    "time": "10:00 to 6:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "desc1": "Who doesn't want guaranteed returns on investment and good interest rates? The scheme that offers all this is",
+    "schemeName": "Ballaleshwar Lakshadhish Dep Yojana",
+    "desc2": "By paying a fixed monthly amount in this scheme, you can become a millionaire. For this, you need to pay the monthly amount as per the table given below.",
+    "paymentMode": "Payment Mode:",
+    "monthlyInstallment": "Monthly Installment",
+    "duration": "Duration:",
+    "durationValue": "24 to 84 Months",
+    "ano": "A.No.",
+    "months": "Months",
+    "amountReceived": "Amount Received"
+  },
+  
+  "childDev": {
+    "title": "Child Development Trust Scheme",
+    "depositTypes": "Deposit Types",
+    "savingsDeposit": "Savings Deposit",
+    "excellenceSavingsDeposit": "Excellence Savings Deposit",
+    "termDeposit": "Term Deposit",
+    "doubleDeposit": "Double Deposit",
+    "monthlyFixedDeposit": "Monthly Fixed Deposit",
+    "childDevelopmentTrust": "Child Development Trust",
+    "officeHours": "Office Hours",
+    "mondaySaturday": "Monday to Saturday",
+    "time": "10:00 to 6:00",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "desc1": "Those saving in this scheme are required to deposit at least",
+    "amount": "Rs. 100/-",
+    "desc2": "or its equivalent every month.",
+    "desc3": "The amount can be invested in this deposit for a minimum period of",
+    "durationRange": "1 year to 5 years.",
+    "desc4": "For more information on Child Development Deposit, contact your nearest branch.",
+    "minimumDeposit": "Minimum Monthly Deposit:",
+    "duration": "Duration:",
+    "ano": "A.No.",
+    "typeDeposits": "Type of Deposits",
+    "deadline": "Deadline (Time Limit)",
+    "interestRate": "Interest Rate",
+    "year": "Year",
+    "years": "Years"
+  },
+  
+  "board": {
+    "title": "Board of Directors",
+
+    "founder": {
+      "name": "Late Jaywantsheth Chimaji Dongre",
+      "designation": "Founder :- Ballaleshwar Cooperative Credit Union Limited"
+    },
+
+    "directors": {
+      "2": {"name":"Mr. Anand Sabaji Gawade","designation":"Chairman"},
+      "3": {"name":"Mr. Bhagwan Bhivaram Shete","designation":"Vice Chairman"},
+      "4": {"name":"Mr. Suresh Sabaji Gawade","designation":"Director"},
+      "5": {"name":"Mr. Baburao Chimaji Dongre","designation":"Director"},
+      "6": {"name":"Mr. Vasant Maruti Gawade","designation":"Director"},
+      "7": {"name":"Mr. Manohar Chimaji Dongre","designation":"Director"},
+      "8": {"name":"Mr. Damaji Nana Dongre","designation":"Director"},
+      "9": {"name":"Mr. Ramesh Yashwant Dhumal","designation":"Director"},
+      "10": {"name":"Mr. Sharad Ganuji Dongre","designation":"Director"},
+      "11": {"name":"Mr. Narendra Balchandra Tamboli","designation":"Director"},
+      "12": {"name":"Mr. Jagannath Bhimaji Date","designation":"Director"},
+      "13": {"name":"Mr. Umesh Jaywant Dongre","designation":"Director"},
+      "14": {"name":"Mr. Daivat Ramchandra Dongre","designation":"Director"},
+      "15": {"name":"Mr. Balasaheb Vitthal Dongre","designation":"Director"},
+      "16": {"name":"Mr. Pradeep Kashinath Navale","designation":"Director"},
+      "17": {"name":"Mrs. Neeta Anand Gawade","designation":"Director"},
+      "18": {"name":"Mrs. Sunita Ramesh Dongre","designation":"Director"},
+      "19": {"name":"Mr. Khandu Bhaurao Aher","designation":"Expert Director"},
+      "20": {"name":"Mr. Harshal Devram Aher","designation":"Expert Director"},
+      "21": {"name":"Mr. Sanjay Shivaji Ghogre","designation":"General Manager"}
+    }
+  },
+  
+  "branchOfficers": {
+    "title": "Branch Officer Board",
+    "description": "Meet our dedicated branch officers leading operations across all branches.",
+
+    "designations": {
+      "loanOfficer": "Loan Officer",
+      "tempRecoveryOfficer": "Temp. Recovery Officer",
+      "branchManager": "Branch Manager"
+    },
+
+    "names": {
+      "1": "Mr. Sachin Ganpat Bhore",
+      "2": "Mr. Satish Damodar More",
+      "3": "Mrs. Sangeeta Vijay Aher",
+      "4": "Mr. Kundlik Baban Gholap",
+      "5": "Mr. Sachin Nandaram Tamboli",
+      "6": "Mrs. Swati Satish Auti",
+      "7": "Mrs. Sadhana Narendra Tamboli",
+      "8": "Swati Mahendra Murade",
+      "9": "Mrs. Sunita Subhash Tamboli",
+      "10": "Mrs. Kavita Nilesh Parkhe",
+      "11": "Mr. Nilesh Dattu Durafe",
+      "12": "Mrs. Rupali Sandeep Kulwade",
+      "13": "Mrs. Archana Dattatreya Thorat",
+      "14": "Mr. Mayur Anil Jagtap",
+      "15": "Varsha Jayaprakash Tamhane",
+      "16": "Mr. Vasant Bajirao Gawade",
+      "17": "Mr. Sandesh Ramesh Dongre",
+      "18": "Mr. Aved Ashok Jadhav"
+    }
+  },
+  
+  "gallery": {
+    "title": "Image Gallery",
+    "subtitle": "Explore our Events & Meetings",
+    "eventsTab": "Events",
+    "meetingsTab": "Meetings",
+    "oturEventHeading": "Otur Branch Inauguration Ceremony",
+    "junnarMeetingHeading": "Members Meeting in Junnar"
+  },
+  
+  "footer": {
+    "contact": "Contact",
+    "office": "Administrative Office",
+    "address": "Natraj Co-op. Housing Society Ltd., Shop No. 5A, Plot No. 15, Sector 4, Sanpada, Navi Mumbai - 400705",
+    "follow": "Follow us:",
+    "audit": "Audit Class A+",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+
+    "loan": {
+      "title": "Loan Facility",
+      "personal": "Personal loan",
+      "vehicle": "Vehicle mortgage",
+      "home": "Home / Shop Loan",
+      "realestate": "Real estate mortgage loan",
+      "sonetaran": "Sonetaran loan",
+      "deposit": "Deposit loan"
+    },
+
+    "deposit": {
+      "title": "Deposit Facility",
+      "savings": "Savings deposits",
+      "excellence": "Excellence Savings Deposit",
+      "term": "Term deposit",
+      "double": "Double deposit",
+      "monthly": "Monthly fixed deposit",
+      "periodic": "Periodic melting",
+      "lakshadhish": "Lakshadhish keep",
+      "child": "Child development deposit"
+    },
+
+    "branches": {
+      "title": "Our Branches",
+      "dongri": "Dongri",
+      "kanjurmarg": "Kanjurmarg",
+      "sanpada": "Sanpada",
+      "ghatkopar": "Ghatkopar",
+      "junnar": "Junnar",
+      "nerul": "Nerul",
+      "manchar": "Manchar",
+      "bankarfata": "Bankarfata",
+      "bhandup": "Bhandup",
+      "kalyan": "Kalyan",
+      "otur": "Otur",
+      "ghansoli": "Ghansoli",
+      "badlapur": "Badlapur"
+    }
+  },
+  
+  "common": {
+    "applyNow": "Apply Now",
+    "readMore": "Read More"
+  },
+
+  "home": {
+
+    "slider": {
+      "newScheme": "New Scheme",
+      "interestRate": "Interest Rate",
+
+      "personalLoan": {
+        "title": "Personal Loan",
+        "subtitle": "Quick Financial Support",
+        "description": "Get instant personal loans with simple documentation and quick approval."
+      },
+
+      "goldLoan": {
+        "title": "Gold Loan",
+        "subtitle": "Unlock the Value of Your Gold",
+        "description": "Avail quick loans against gold at competitive interest rates."
+      },
+
+      "fd": {
+        "title": "Fixed Deposit Scheme",
+        "subtitle": "Secure Your Future",
+        "description": "Invest safely with attractive interest rates and guaranteed returns."
+      }
+    },
+
+    "sidebar": {
+      "savingsPlan": "Savings Plan",
+      "savings1": "Daily Deposit Scheme",
+      "savings2": "Recurring Deposit Scheme",
+
+      "depositScheme": "Deposit Scheme",
+      "lakhLakshmi": "Lakh Lakshmi Scheme",
+      "welfareDeposit": "Welfare Deposit Scheme",
+      "retirementScheme": "Retirement Scheme",
+
+      "loanScheme": "Loan Scheme",
+      "generalLoan": "General Loan",
+      "vehicleLoan": "Vehicle Loan",
+      "homeLoan": "Home Loan"
+    },
+
+    "about": {
+      "subtitle": "About Us",
+      "title": "Ballaleshwar Co-operative Credit Society",
+      "description": "Ballaleshwar Co-operative Credit Society provides reliable and transparent financial services for the financial growth of its members."
+    },
+
+    "deposit": {
+      "subtitle": "Deposit Schemes",
+      "title": "Our Deposit Facilities",
+      "description": "We offer multiple saving and deposit schemes designed to secure your financial future."
+    },
+
+    "services": {
+
+      "savings": {
+        "title": "Savings Deposit",
+        "desc": "Flexible savings deposit options for individuals and families."
+      },
+
+      "excellence": {
+        "title": "Excellence Deposit",
+        "desc": "Premium deposit schemes offering higher returns."
+      },
+
+      "term": {
+        "title": "Term Deposit",
+        "desc": "Secure long term deposits with attractive interest rates."
+      },
+
+      "double": {
+        "title": "Double Deposit",
+        "desc": "Special scheme to double your investment over time."
+      },
+
+      "monthlyFD": {
+        "title": "Monthly Fixed Deposit",
+        "desc": "Earn fixed monthly income through our FD plans."
+      },
+
+      "periodic": {
+        "title": "Periodic Deposit",
+        "desc": "Save regularly and build wealth with periodic deposits."
+      }
+    },
+
+    "loanFacility": {
+      "subtitle": "Loan Facilities",
+      "title": "Loans We Provide",
+      "description": "We provide various loan facilities with simple process and quick approval."
+    },
+
+    "loans": {
+
+      "personal": {
+        "title": "Personal Loan",
+        "desc": "Quick personal loans for your financial needs."
+      },
+
+      "vehicle": {
+        "title": "Vehicle Loan",
+        "desc": "Finance your dream vehicle with easy repayment options."
+      },
+
+      "home": {
+        "title": "Home Loan",
+        "desc": "Affordable home loans to make your dream home possible."
+      },
+
+      "property": {
+        "title": "Loan Against Property",
+        "desc": "Get funds using your property as collateral."
+      },
+
+      "gold": {
+        "title": "Gold Loan",
+        "desc": "Instant loan against gold ornaments."
+      },
+
+      "deposit": {
+        "title": "Loan Against Deposit",
+        "desc": "Avail loans using your fixed deposits."
+      }
+    },
+
+    "stats": {
+      "years": "Years of Experience",
+      "members": "Total Members",
+      "turnover": "Annual Turnover",
+      "branches": "Branches"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
